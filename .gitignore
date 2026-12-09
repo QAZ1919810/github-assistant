@@ -1,0 +1,17 @@
+# 环境与凭据
+.env
+.venv/
+
+# 本地索引与缓存
+.storage/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# 安装日志
+install.log
+
+# 编辑器
+.vscode/
+.idea/

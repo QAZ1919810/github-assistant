@@ -1,0 +1,23 @@
+# === 核心 RAG 框架 ===
+llama-index>=0.14,<0.15
+llama-index-vector-stores-elasticsearch>=0.5
+
+# === LLM 与 Embedding（代码实际使用 OpenAI，非 Ollama）===
+llama-index-llms-openai>=0.6
+llama-index-embeddings-openai>=0.5
+
+# === 数据存储 ===
+elasticsearch>=8.15
+
+# === 运行时支撑 ===
+python-dotenv>=1.0
+nest-asyncio>=1.6
+GitPython>=3.1
+
+# === 评估模块 ===
+pandas>=2.2
+tabulate>=0.9
+
+# === 代码分块（CodeSplitter 当前在 elasticsearch_connector.py 中已注释，按需启用时再装）===
+# tree-sitter>=0.23
+# tree-sitter-languages==1.10.2
